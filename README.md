@@ -57,5 +57,36 @@ Stock Portfolio Tracker is a simple Python project that helps users calculate th
 ## Internship
 CodeAlpha Python Programming Internship
 
+
+---
+
+# CodeAlpha Task 3 – Task Automation with Python Scripts
+
+## Project Description
+Task Automation is a Python project that automatically moves JPG files from one folder to another. It helps save time by performing repetitive file-organizing tasks.
+
+## Features
+- Creates source and destination folders.
+- Identifies JPG files automatically.
+- Moves JPG files into a separate folder.
+- Counts the number of files moved.
+- Displays a success message.
+
+## Technologies Used
+- Python
+- OS module
+- File handling
+- Loops
+- Conditional statements
+
+## How to Run
+1. Open the Python file in an editor.
+2. Run the program.
+3. The program creates the required folders.
+4. JPG files are moved automatically.
+5. Check the output for the number of files moved.
+
+## Internship
+CodeAlpha Python Programming Internship
 ## Internship
 CodeAlpha Python Programming Internship
